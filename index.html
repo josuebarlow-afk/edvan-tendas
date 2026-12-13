@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edvan Tendas</title>
+<style>
+  :root { --bg:#343438; --gold:#E0B24A; --gold2:#F7E08A; --txt:#ffffff; --muted:#cfcac4; }
+  @media (prefers-color-scheme: light) { :root { --bg:#343438; } }
+  html, body { margin:0; padding:0; background:var(--bg); color:var(--txt); }
+  body { font-family: "Segoe UI", Arial, Helvetica, sans-serif; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px 16px; box-sizing:border-box; }
+  .card { width:100%; max-width:420px; text-align:center; }
+  .logo { width:100%; max-width:300px; height:auto; border-radius:14px; display:block; margin:0 auto 18px; }
+  h1 { font-size:22px; margin:0 0 6px; letter-spacing:.5px; color:var(--gold2); }
+  p.tag { margin:0 0 26px; color:var(--muted); font-size:15px; line-height:1.4; }
+  .btn { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; box-sizing:border-box; padding:16px 18px; margin:0 0 14px; border-radius:14px; text-decoration:none; font-weight:700; font-size:16px; color:#fff; transition:transform .15s ease, opacity .15s ease; }
+  .btn:hover, .btn:focus { transform:translateY(-2px); opacity:.95; }
+  .btn svg { width:22px; height:22px; flex-shrink:0; fill:currentColor; }
+  .ig { background:linear-gradient(135deg,#f58529,#dd2a7b 50%,#8134af); }
+  .wa { background:#25D366; color:#0b2e16; }
+  .phone { margin-top:8px; font-size:14px; color:var(--muted); }
+  .phone strong { color:var(--gold); letter-spacing:.5px; }
+  .city { margin-top:18px; font-size:12px; color:#9a958f; letter-spacing:1px; text-transform:uppercase; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo" src="logo.jpg" alt="Logo Edvan Tendas">
+    <h1>Edvan Tendas</h1>
+    <p class="tag">Fabricação, locação e montagem de tendas</p>
+
+    <a class="btn ig" href="https://www.instagram.com/tendasdoedvan/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-2.5.1-3.6 1.2-3.7 3.7-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 2.5 1.2 3.6 3.7 3.7 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c2.5-.1 3.6-1.2 3.7-3.7.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-2.5-1.2-3.6-3.7-3.7-1.2-.1-1.6-.1-4.7-.1zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 1.8a3.1 3.1 0 100 6.2 3.1 3.1 0 000-6.2zm5.2-3.3a1.2 1.2 0 110 2.3 1.2 1.2 0 010-2.3z"/></svg>
+      Siga no Instagram
+    </a>
+
+    <a class="btn wa" href="https://wa.me/5585986285949" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 1.8a8.2 8.2 0 11-4.2 15.3l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0112 3.8zm-3.1 4.3c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.4 2.5 1 3 .8 3.6.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4l-2-1c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.4c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.5-.4-.5-.6-.5h-.5z"/></svg>
+      Falar no WhatsApp
+    </a>
+
+    <div class="phone">WhatsApp: <strong>+55 85 98628-5949</strong></div>
+    <div class="city">Atendimento em Fortaleza e região</div>
+  </main>
+</body>
+</html>
